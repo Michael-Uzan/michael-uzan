@@ -30,7 +30,7 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/Michael-Uzan/hlid"><img src="assets/hlid.png" alt="Hlid design: an agent loop reading a repo and writing a security report" width="100%"></a>
+      <a href="https://github.com/Michael-Uzan/hlid"><img src="assets/hlid.png" alt="Hlid agent loop: budget check, read-only repo tools, verified findings, then the report" width="100%"></a>
       <h3>🛡️ Hlid</h3>
       An LLM agent that security-reviews a repo, read-only. Every finding cites lines it actually read.
       <br><br>
@@ -90,13 +90,13 @@
 
 ## 🧭 The road so far
 
-| When    | Where                               | What                                                |
-| ------- | ----------------------------------- | --------------------------------------------------- |
-| 2025 →  | 🟢 **Leverate**                     | Full-Stack & Agentic AI Engineer                    |
-| 2024–25 | 🟣 **Byond XR / Imagine Spaces AI** | AI image platform, 3D showrooms for LEGO and Tilebar |
-| 2021–23 | 🔵 **Faintlines**                   | Full-stack with React, Python and MongoDB           |
-| 2019–21 | 🟡 **Storyball**                    | Junior dev, React game generators                   |
-| 2016–19 | ⚪ **Intel**                        | Mechanical Project Engineer on chip-fab systems     |
+| Where                              | What                                                 |
+| ---------------------------------- | ---------------------------------------------------- |
+| 🟢 **Leverate**                     | Full-Stack & Agentic AI Engineer                     |
+| 🟣 **Byond XR / Imagine Spaces AI** | AI image platform, 3D showrooms for LEGO and Tilebar |
+| 🔵 **Faintlines**                   | Full-stack with React, Python and MongoDB            |
+| 🟡 **Storyball**                    | Junior dev, React game generators                    |
+| ⚪ **Intel**                        | Mechanical Project Engineer on chip-fab systems      |
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=michael-uzan&label=visitors&color=1fa84f&style=flat-square" alt="Profile visitors">
