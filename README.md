@@ -51,7 +51,7 @@
       <img src="https://img.shields.io/badge/Qdrant-Voyage-dc244c?style=flat-square" alt="Qdrant and Voyage">
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/Michael-Uzan/portfolio"><img src="assets/portfolio-home.png" alt="Portfolio home: portrait, name and a typing terminal over digital rain" width="100%"></a>
+      <a href="https://github.com/Michael-Uzan/portfolio-showcase"><img src="assets/portfolio-home.png" alt="Portfolio home: portrait, name and a typing terminal over digital rain" width="100%"></a>
       <h3>🐇 Portfolio</h3>
       A Matrix-style scroll story with a white rabbit to follow and two small games.
       <br><br>
